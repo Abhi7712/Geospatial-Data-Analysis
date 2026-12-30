@@ -40,11 +40,12 @@ This project analyzes India-wide sales data from a fictional office supplies com
 ## Geographical Visualizations
 
 ### State-wise Sales Distribution
+
 ![State-wise Sales Map](screenshots/state_wise_sales_map.png)
 
 ### City-wise Sales Distribution
-![City-wise Bubble Chart](screenshots/city_wise_bubble_chart.png)
 
+![City-wise Bubble Chart](screenshots/city_wise_bubble_chart.png)
 ## Business Recommendations
 
 ### Recommended for Expansion
